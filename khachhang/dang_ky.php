@@ -1,0 +1,6 @@
+<?php
+require_once("../ham_chung.php"); $ten_trang="Đăng ký tài khoản"; require("dau_trang.php");
+?>
+<div class="customer-form"><h2>Tạo tài khoản PhoneZone</h2><p class="text-muted">Đăng ký để lưu giỏ hàng và theo dõi đơn mua.</p>
+<form action="xu_ly_dang_ky.php" method="post"><div class="mb-3"><label class="form-label">Họ và tên</label><input class="form-control" name="Ho_Ten" required></div><div class="mb-3"><label class="form-label">Tên đăng nhập</label><input class="form-control" name="Ten_Dang_Nhap" required></div><div class="mb-3"><label class="form-label">Email</label><input class="form-control" type="email" name="Email" required></div><div class="mb-3"><label class="form-label">Mật khẩu (ít nhất 6 ký tự)</label><input class="form-control" type="password" name="Mat_Khau" minlength="6" required></div><button class="btn btn-primary w-100">Đăng ký</button></form><p class="text-center mt-3 mb-0">Đã có tài khoản? <a href="dang_nhap.php">Đăng nhập</a></p></div>
+<?php require("cuoi_trang.php"); ?>

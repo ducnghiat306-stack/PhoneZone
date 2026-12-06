@@ -1,0 +1,3 @@
+</main><footer class="store-footer"><div><b>PhoneZone</b><p>Website bán điện thoại và quản lý cửa hàng.</p></div><div><span><i class="bi bi-shield-check"></i> Thông tin sản phẩm rõ ràng</span><span><i class="bi bi-headset"></i> Hỗ trợ khách hàng</span><span><i class="bi bi-truck"></i> Giao hàng tận nơi</span></div></footer>
+<script src="../js/jquery-4.0.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="../js/ung_dung.js"></script></body></html>
